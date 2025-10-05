@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeFFect AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="website icon" type="png"
+        href="./image/CodeFFect Robot Logo.png">
+</head>
+
+<body>
+    <div class="header">
+        <h1>CodeFFect AI</h1>
+        <img class="robo" src="./image/CodeFFect Robot Logo.png" alt="image">
+    </div>
+    <div>
+        <ul class="output" id="output"></ul>
+    </div>
+    <div id="typing" style="display: none">Typing ...</div>
+    <div>
+        <ul id="list"></ul>
+    </div>
+
+    <div class="chat-footer">
+        <div class="btns">
+            <button class="btn6" type="button" onclick="quickSend('Hello')">Hello</button>
+            <button class="btn5" type="button" onclick="quickSend('Introduce yourself')">Introduce</button>
+            <button class="btn1" type="button" onclick="quickSend('Register')">Register</button>
+            <button class="btn7" type="button" onclick="quickSend('What is CodeFFect')">About CodeFFect</button>
+            <button class="btn2" type="button" onclick="quickSend('Schedule')">Schedule</button>
+            <button class="btn3" type="button" onclick="quickSend('Fees')">Fees</button>
+            <button class="btn4" type="button" onclick="quickSend('Tell me a joke')">Tell a Joke</button>
+        </div>
+
+        <div class="message-box">
+            <input onkeydown="sendMessage(event)" type="text" placeholder="Ask anything or Press a quick button"
+                id="chatInput" />
+        </div>
+        <p>© 2025 <span class="hover">CodeFFect</span>, All Rights Reserved.</p>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+
+</html>
